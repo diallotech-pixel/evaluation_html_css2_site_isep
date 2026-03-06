@@ -1,0 +1,22 @@
+.site-header {
+    background-color: #fff;
+    padding: 18px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.logo img {
+    height: 45px;
+    width: auto;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+

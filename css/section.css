@@ -1,0 +1,147 @@
+.hero-section {
+    padding: 50px 0 0 0;
+    background-color: #fff;
+}
+
+.hero-top {
+    margin-bottom: 40px;
+}
+
+.hero-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.partners {
+    text-align: right;
+}
+
+.partners-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #999;
+    margin-bottom: 12px;
+}
+/* Image du campus */
+.hero-image {
+    width: 100%;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.partners-logos {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.partners-logos img {
+    height: 28px;
+    width: auto;
+}
+
+.filieres-section {
+    background-color: #F7F6F4;
+    padding: 80px 0;
+}
+
+.filieres-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.filieres-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 50px;
+}
+
+.filieres-cards {
+    gap: 0;
+}
+
+.filiere-card {
+    text-align: center;
+    padding: 10px 20px;
+}
+.filiere-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px auto;
+}
+
+.filiere-icon img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+.filiere-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 14px;
+}
+
+.filiere-desc {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 18px;
+}
+
+.filiere-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1a1a1a;
+    text-decoration: none;
+}
+
+.cta-section {
+    position: relative;
+    background-image: url('../images/hero.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 120px 0;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.cta-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 14px 36px;
+    background-color: #fff;
+    color: #1a1a1a;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.cta-deadline {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.8);
+}
